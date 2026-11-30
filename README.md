@@ -1,79 +1,38 @@
-# 🧼 شركة الواد للتنظيف | Landing Page
+# El-Wad Cleaning Company: Landing Page
 
-صفحة هبوط (Landing Page) احترافية لشركة **الواد للتنظيف**، مصممة بالكامل باللغة العربية (RTL) لعرض خدمات التنظيف بشكل واضح وجذاب، ومناسبة للنشر على GitHub Pages أو العرض على منصات العمل الحر.
+A one-page Arabic (RTL) landing page for a cleaning company, "El-Wad" (الواد للتنظيف). Built with plain HTML, CSS and JavaScript, no framework and no build step.
 
----
+**Live site:** https://el-wad-premium-landing-page.vercel.app
 
-## 📌 نبذة عن المشروع
+![Landing page screenshot](Screenshot%202025-12-27%20233357.png)
 
-هذا المشروع عبارة عن صفحة هبوط احترافية تم تطويرها باستخدام **HTML + CSS + JS**، مع التركيز على:
+## Page sections
 
-- تصميم احترافي وسلس (Premium Fresh Luxury)
-- تجربة مستخدم واضحة وتفاعلية
-- توافق كامل مع اللغة العربية (RTL)
-- سرعة تحميل وأداء استثنائي
+- **Hero:** company introduction with a booking button.
+- **Services:** a bento-style grid covering house and villa cleaning, post-construction cleaning, office cleaning, tank cleaning, pest control, and carpet and upholstery cleaning.
+- **Why us:** company strengths.
+- **How it works:** the steps to get the service.
+- **Testimonials:** customer reviews.
+- **Booking:** a booking form and contact details.
+- **Footer:** quick links and contact information.
 
----
+## Tech
 
-## 🛠️ التقنيات المستخدمة
+- HTML5 and CSS3 (Flexbox, Grid)
+- Vanilla JavaScript for animations and scroll behavior (`script.js`)
+- Google Fonts: Cairo and Tajawal
+- Responsive layout for mobile and desktop
 
-- HTML5 (Semantic Markup)
-- CSS3 (Flexbox + Grid + Bento Layout)
-- JavaScript (Vanilla JS for animations)
-- Google Fonts (Cairo + Tajawal)
-- Responsive Design (متوافق مع الجوال والكمبيوتر)
+## Run locally
 
----
+No setup needed. Clone the repo and open `index.html` in a browser.
 
-## 🧹 الخدمات المعروضة
+```bash
+git clone https://github.com/jodx19/El-Wad-Premium-Landing-Page.git
+```
 
-- تنظيف المنازل والفلل
-- تنظيف ما بعد البناء
-- تنظيف المكاتب والشركات
-- تنظيف الخزانات
-- مكافحة الحشرات
-- تنظيف السجاد والمفروشات
+## Notes
 
----
+The images in `images/` were generated with AI. The page is a design and front-end exercise.
 
-## 🖼️ محتويات الصفحة
-
-- **Hero Section**: عرض تعريفي بالشركة مع صور فاخرة وأنيميشن Sparkles وزر حجز.
-- **Services Section**: عرض الخدمات بتنسيق Bento Grid العصري.
-- **Why Us Section**: مميزات الشركة وإحصائيات تفاعلية.
-- **How It Works**: خطوات الحصول على الخدمة.
-- **Testimonials**: آراء العملاء بتنسيق جذاب.
-- **Contact / Booking Section**: نموذج حجز احترافي + معلومات التواصل.
-- **Footer**: روابط سريعة ومعلومات التواصل.
-
----
-
-## 📍 بيانات الشركة
-
-- **الاسم:** شركة الواد للتنظيف
-- **العنوان:** ابن خلدون، المحطة، حائل 55421، المملكة العربية السعودية
-- **ساعات العمل:** 8 صباحًا – 8 مساءً
-
----
-
-## 🚀 طريقة التشغيل محليًا
-
-1. قم بتحميل أو نسخ ملفات المشروع
-2. افتح ملف `index.html` باستخدام أي متصفح
-3. لا يتطلب أي إعدادات إضافية
-
----
-
-## 📸 الصور
-
-- تم توليد صور المشروع باستخدام الذكاء الاصطناعي لضمان طابع فاخر وحصري (Premium Look).
-- الصور محفوظة في مجلد `images/`.
-
----
-
-## ✍️ المطور
-
-تم تطوير هذا المشروع بواسطة **محمود مصطفى** كصفحة هبوط احترافية عالمية المستوى.
----
-
-
+Built by Mahmoud Mostafa.
